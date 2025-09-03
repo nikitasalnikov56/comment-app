@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "450577951447",
+    "project_id": "coment-be4a0",
+    "storage_bucket": "coment-be4a0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:450577951447:android:6d9cfe5d480a9924255e92",
+        "android_client_info": {
+          "package_name": "com.thousand.comentt"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWDoIgAqmPnZT-e4ChPhcCcnI0SLmWVsk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
